@@ -1,0 +1,9 @@
+node_modules
+dist
+*.tsbuildinfo
+.DS_Store
+# Never commit real broker exports
+*.csv
+!sample-*.csv
+# Licensed index data (MSCI, S&P DJI) – generated locally by `npm run update-benchmarks`
+src/data/benchmarks.json
